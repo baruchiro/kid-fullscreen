@@ -32,7 +32,7 @@ const CustomCursor: React.FC = () => {
       }}
     >
       <div className="animate-spin-slow">
-        <Star size={36} color="#FBBF24" fill="#FBBF24" strokeWidth={1.5} />
+        <Star size={72} color="#FBBF24" fill="#FBBF24" strokeWidth={1.5} />
       </div>
     </div>
   );
