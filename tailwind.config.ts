@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -52,16 +53,37 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				sidebar: {
-					DEFAULT: 'hsl(var(--sidebar-background))',
-					foreground: 'hsl(var(--sidebar-foreground))',
-					primary: 'hsl(var(--sidebar-primary))',
-					'primary-foreground': 'hsl(var(--sidebar-primary-foreground))',
-					accent: 'hsl(var(--sidebar-accent))',
-					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
-					border: 'hsl(var(--sidebar-border))',
-					ring: 'hsl(var(--sidebar-ring))'
-				}
+				// Additional kid-friendly colors
+				blue: {
+					light: '#7CC0FF',
+					DEFAULT: '#3B82F6',
+					dark: '#1D4ED8'
+				},
+				red: {
+					light: '#FCA5A5',
+					DEFAULT: '#EF4444',
+					dark: '#B91C1C'
+				},
+				yellow: {
+					light: '#FDE68A',
+					DEFAULT: '#FBBF24',
+					dark: '#D97706'
+				},
+				green: {
+					light: '#86EFAC',
+					DEFAULT: '#22C55E',
+					dark: '#15803D'
+				},
+				purple: {
+					light: '#D8B4FE',
+					DEFAULT: '#A855F7',
+					dark: '#7E22CE'
+				},
+				pink: {
+					light: '#FBCFE8',
+					DEFAULT: '#EC4899',
+					dark: '#BE185D'
+				},
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -70,20 +92,12 @@ export default {
 			},
 			keyframes: {
 				'accordion-down': {
-					from: {
-						height: '0'
-					},
-					to: {
-						height: 'var(--radix-accordion-content-height)'
-					}
+					from: { height: '0' },
+					to: { height: 'var(--radix-accordion-content-height)' }
 				},
 				'accordion-up': {
-					from: {
-						height: 'var(--radix-accordion-content-height)'
-					},
-					to: {
-						height: '0'
-					}
+					from: { height: 'var(--radix-accordion-content-height)' },
+					to: { height: '0' }
 				}
 			},
 			animation: {
