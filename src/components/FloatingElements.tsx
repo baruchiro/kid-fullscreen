@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Balloon, Sparkles, Heart, Cake, Gift, Rocket } from 'lucide-react';
+import { Star, Sparkles, Heart, Cloud, Gift, Rocket, Music, Sun, Moon } from 'lucide-react';
 
 interface FloatingElementsProps {
   count?: number;
@@ -8,12 +8,15 @@ interface FloatingElementsProps {
 
 const FloatingElements: React.FC<FloatingElementsProps> = ({ count = 15 }) => {
   const elements = [
-    { icon: Balloon, color: '#EC4899', size: 48 },
+    { icon: Star, color: '#EC4899', size: 48 },
     { icon: Sparkles, color: '#A855F7', size: 36 },
     { icon: Heart, color: '#EF4444', size: 40 },
-    { icon: Cake, color: '#22C55E', size: 42 },
+    { icon: Cloud, color: '#22C55E', size: 42 },
     { icon: Gift, color: '#3B82F6', size: 44 },
-    { icon: Rocket, color: '#F97316', size: 46 }
+    { icon: Rocket, color: '#F97316', size: 46 },
+    { icon: Music, color: '#F59E0B', size: 38 },
+    { icon: Sun, color: '#FBBF24', size: 50 },
+    { icon: Moon, color: '#8B5CF6', size: 40 }
   ];
 
   const randomElements = Array.from({ length: count }, (_, index) => {
